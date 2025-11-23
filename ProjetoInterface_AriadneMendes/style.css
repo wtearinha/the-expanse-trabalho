@@ -1,0 +1,353 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+     text-decoration: none;
+    list-style: none;
+}
+
+
+body { 
+    width: 100%;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-image: radial-gradient(circle, #010b19, #041122, #05152a, #031934, #021d3d, #021e41, #021f44, #032048, #032046, #031f45, #041f43, #041e42);
+    background-size: 100% 100%;
+    color: #ffffff; 
+    overflow-x: hidden;
+    line-height: 1.6;   
+}
+
+/*  header  */
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+header {
+    background-color: #011531;
+    color: #fff;
+    padding: 10px 0;
+   /* =====  position: sticky; ===== */
+    top: 0;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    gap: 20px;
+}
+
+.logo img{
+    width: 90%;
+    max-width: 400px;
+    height: 180px;
+    object-fit: scale-down;
+    margin: 0 auto 0px;
+    ;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li{
+    margin: 0px;
+    font-size: 1.5rem;
+}
+
+.menu li a{
+    color:#f5f5f5;
+    text-decoration: none; 
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+    position: relative;
+    display: inline-block;
+}
+
+.menu li a:hover {
+    color: #fffade;
+    background-color: #05294d;
+}
+
+/*sobre */
+.principal{
+    padding-top: 50px;
+    padding-bottom: 90px;
+    max-width: 100%;
+    min-height: 750px;
+}
+
+.thebelt{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.ceres{
+    height: 550px;
+    width: 100%;
+    margin: 20px;
+}
+
+.sobre, .title{
+    margin: 20px;
+    line-height: 30px;
+}
+
+.title{
+      text-transform: uppercase;
+      color: #f9f871;
+}
+
+.sobre{
+    flex: 1;
+    min-width: 300px;
+    padding-top: 120px;
+    line-height: 30px;
+}
+
+.button { 
+    background-color: #343fa5; 
+    border: 0;
+    border-radius: 12px;
+    color: rgb(0, 0, 0); 
+    padding: 10px 24px; 
+    text-align: center; 
+    text-decoration: none; 
+    display: inline-block; 
+    font-size: 20px; 
+    margin: 4px 2px; 
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+/* importantes */
+.importante {
+    background-color: #040a24;
+    display: flex;
+    justify-content: center; 
+    gap: 80px;
+    flex-wrap: wrap;
+    margin: auto;
+    padding: 40px 20px;    
+}
+
+.importante img{
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: cover;
+    margin: 0 auto 15px;
+}
+
+.importante p{
+    font-family: Sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    max-width: 400px;
+}
+
+/*  tabela */  
+table{
+    width: 60%;
+    border-collapse: collapse;
+    background: rgb(3, 7, 29);
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    min-width: 600px;
+}
+
+caption,
+th,
+td{
+    padding: 1.2rem;
+    text-align: left;
+}
+
+th{
+    background: hsl(239 91% 9%/ 0,5);
+}
+
+caption{
+   color: #4b62e7;
+    background: hsl(246 78%  7%/ 0.1);
+    font-size: 1.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+tr:nth-of-type(2n){
+    background: hsla(247, 69%, 28%, 0.1);
+}
+
+/*  formulario */
+#formulario {
+    display:flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+.confirmar{
+  margin: 80px auto; 
+}
+
+#formulario input{
+    width: 80%;
+    padding: 20px;
+    border-radius: 20px;
+    border: none;
+    align-items: center;
+}
+
+#formulario textarea {
+    width: 50%;
+    padding: 20px;
+    border-radius: 20px;
+    border: none;
+    display:block;
+    align-items: center;
+}
+
+#formulario textarea {
+    height: 120px;
+    resize:both;
+}
+
+#formulario button {
+    width: 80%;
+    font-size: 15px;
+    border: none;
+    outline: none;
+    padding: 15px;
+    border-radius: 14px;
+    color: #171f88;
+    background-color:#051638 ;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#formulario button:hover {
+    background: #08294e;
+}
+
+#formu h2{
+  font-size: 40px;
+  font-weight: bold;
+}
+
+
+footer {
+  text-align: center;
+  padding: 5px;
+  background-color: #09246e;
+  color: #d16aff;
+}
+
+/* ===== Responsivel===== */
+ 
+ @media (max-width: 992px) {
+  .thebelt {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .sobre {
+    padding-top: 40px;
+  }
+  
+  .title::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+  
+  .menu {
+    justify-content: center;
+  }
+  
+  .menu li {
+    font-size: 1rem;
+  }
+  
+  .principal {
+    padding: 40px 0;
+  }
+  
+  .importante {
+    padding: 40px 20px;
+  }
+  
+  .importante img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 650px) {
+    .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+    .menu li {
+    width: 100%;
+    text-align: center;
+  }
+
+    .importante img {
+    height: 300px;
+    }
+
+    th{
+        display: none;
+    }
+
+    td{
+        display: block;
+        padding: .5rem 1rem;
+    }
+    
+    td::before{
+        content: attr(data-cell) ": ";
+        font-weight: 700;
+        text-transform: capitalize;
+    }
+}
+
+
+@media (max-width: 480px) {
+  .logo a {
+    font-size: 1.7rem;
+  }
+  
+  .importante img {
+    height: 250px;
+  }
+  
+  .ceres {
+    height: auto;
+  }
+}
